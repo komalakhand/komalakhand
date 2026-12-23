@@ -1,37 +1,26 @@
-# KOMAL AKHAND
+# Hi, I'm Komal Akhand 👋
 
-### Data Analytics | Machine Learning | Python Development
+### Final-Year B.Tech CSE (Data Science) Student | Aspiring Data Analyst | Machine Learning Enthusiast
 
-**Final-Year B.Tech Student — Computer Science & Engineering (Data Science), 2027**
+I turn data into insights and ideas into practical solutions. Passionate about Python, SQL, Power BI, and Machine Learning, I enjoy exploring data, building intelligent applications, and solving real-world problems through technology.
 
-Nagpur, Maharashtra, India
+🚀 **Building | Learning | Analysing | Growing**
+
+📍 Nagpur, India | 🎓 Class of 2027
 
 ---
 
-## PROFILE
+## 👩‍💻 About Me
 
 I am a final-year Computer Science and Engineering student specializing in Data Science, with a strong interest in Data Analytics, Machine Learning, and Python development.
 
-I enjoy exploring datasets, identifying patterns, building predictive models, and transforming raw data into meaningful insights. I have worked on academic and practical projects involving data analysis, machine learning, sensor data processing, and application development.
+Through academic and practical projects, I have gained experience in data preprocessing, exploratory data analysis, visualization, machine learning, and application development.
 
-My goal is to apply my technical knowledge to solve real-world problems while continuously learning and growing as a technology professional.
-
----
-
-## EXPLORE MY PROFILE
-
-| Area | Focus |
-|---|---|
-| Primary Interest | Data Analytics & Machine Learning |
-| Programming | Python, SQL, PHP, Java |
-| Analytics | Power BI, Pandas, NumPy |
-| Machine Learning | Scikit-learn, PyTorch |
-| Development | Streamlit, Gradio, MySQL |
-| Education | B.Tech CSE (Data Science), 2027 |
+I believe in continuous learning, practical implementation, and building solutions that solve real-world problems.
 
 ---
 
-## TECHNICAL EXPERTISE
+## 🛠️ Technical Expertise
 
 <details>
 <summary><b>Programming Languages & Databases</b></summary>
@@ -82,19 +71,19 @@ My goal is to apply my technical knowledge to solve real-world problems while co
 
 ---
 
-## LIVE PROJECTS
+## 🌐 Live Projects
 
-These are three of my deployed applications.
+Explore my deployed applications:
 
-| Project | Description | Application |
+| Project | Description | Demo |
 |---|---|---|
-| Healthcare Data Analysis | Maternal healthcare analytics platform | [Open Demo](https://healthcare-data-analysis-komal.streamlit.app/) |
-| Agriculture Management System | Farmer, product and transaction management | [Open Demo](https://agriculturems.infy.click) |
-| Driver Behaviour Classification | Sensor-based driving behaviour prediction | [Project Demo Video](https://drive.google.com/file/d/1KMTKcSE927Nzse9Y-8uTltPXKUZUQth6/view?usp=drivesdk) |
+| Healthcare Data Analysis | Maternal healthcare analytics platform | [Live Demo](https://healthcare-data-analysis-komal.streamlit.app/) |
+| Agriculture Management System | Farmer, product and transaction management | [Live Demo](https://agriculturems.infy.click) |
+| Driver Behaviour Classification | Sensor-based driving behaviour prediction | [Demo Video](https://drive.google.com/file/d/1KMTKcSE927Nzse9Y-8uTltPXKUZUQth6/view?usp=drivesdk) |
 
 ---
 
-## FEATURED PROJECTS
+## 🚀 Featured Projects
 
 <details open>
 <summary><b>01. Driver Behaviour Classification Using Sensor Fusion</b></summary>
@@ -186,10 +175,10 @@ A collaborative Formula SAE project involving telemetry data processing and anal
 
 ---
 
-## INTERNSHIPS & CERTIFICATIONS
+## 📜 Internships & Certifications
 
 <details>
-<summary><b>View Certifications & Professional Learning</b></summary>
+<summary><b>View Professional Learning & Certifications</b></summary>
 
 - Siemens Data Science Master Virtual Internship — AICTE EduSkills
 - NPTEL Machine Learning for Data Science — IIT Madras
@@ -202,7 +191,7 @@ A collaborative Formula SAE project involving telemetry data processing and anal
 
 ---
 
-## CURRENT LEARNING
+## 📚 Currently Learning
 
 - Advanced SQL and database concepts
 - Python problem solving
@@ -212,7 +201,7 @@ A collaborative Formula SAE project involving telemetry data processing and anal
 
 ---
 
-## GITHUB ACTIVITY
+## 📊 GitHub Analytics
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=komalakhand&show_icons=true&theme=transparent&hide_border=true" width="49%" />
@@ -225,16 +214,15 @@ A collaborative Formula SAE project involving telemetry data processing and anal
 
 ---
 
-## LET'S CONNECT
+## 🤝 Let's Connect
 
 I am interested in opportunities related to Data Analytics, Machine Learning, and Python Development.
 
-**LinkedIn:** [Connect with me](https://www.linkedin.com/in/komal-akhand-78305329a/)
-
-**GitHub:** [Explore my repositories](https://github.com/komalakhand?tab=repositories)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/komal-akhand-78305329a/)
+- **GitHub:** [Explore my repositories](https://github.com/komalakhand?tab=repositories)
 
 ---
 
 <p align="center">
-  <i>Learning continuously. Building practically. Growing with technology.</i>
+  <i>"Learning continuously. Building practically. Growing with technology."</i>
 </p>
