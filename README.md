@@ -16,98 +16,180 @@ I enjoy exploring datasets, identifying patterns, building predictive models, an
 
 My goal is to apply my technical knowledge to solve real-world problems while continuously learning and growing as a technology professional.
 
-**Currently focused on:** Data Analytics, Python, SQL, Power BI and Machine Learning.
+---
+
+## EXPLORE MY PROFILE
+
+| Area | Focus |
+|---|---|
+| Primary Interest | Data Analytics & Machine Learning |
+| Programming | Python, SQL, PHP, Java |
+| Analytics | Power BI, Pandas, NumPy |
+| Machine Learning | Scikit-learn, PyTorch |
+| Development | Streamlit, Gradio, MySQL |
+| Education | B.Tech CSE (Data Science), 2027 |
 
 ---
 
 ## TECHNICAL EXPERTISE
 
-| Category | Skills |
-|---|---|
-| Programming | Python, SQL, PHP, Java |
-| Data Analysis | Pandas, NumPy, Excel, Exploratory Data Analysis |
-| Visualization | Power BI, Matplotlib, Seaborn |
-| Machine Learning | Scikit-learn, PyTorch, Deep Learning |
-| Databases | MySQL |
-| Web Development | HTML, CSS, JavaScript |
-| Tools | Jupyter Notebook, Google Colab, VS Code, Git, GitHub |
-| Frameworks | Streamlit, Gradio |
+<details>
+<summary><b>Programming Languages & Databases</b></summary>
+
+- Python
+- SQL
+- PHP
+- Java
+- MySQL
+
+</details>
+
+<details>
+<summary><b>Data Analytics & Visualization</b></summary>
+
+- Power BI
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Excel
+- Exploratory Data Analysis
+
+</details>
+
+<details>
+<summary><b>Machine Learning & Development</b></summary>
+
+- Scikit-learn
+- PyTorch
+- Deep Learning
+- Feature Engineering
+- Model Evaluation
+- Streamlit
+- Gradio
+
+</details>
+
+<details>
+<summary><b>Tools & Platforms</b></summary>
+
+- Jupyter Notebook
+- Google Colab
+- VS Code
+- Git & GitHub
+
+</details>
 
 ---
 
-## SELECTED PROJECTS
+## LIVE PROJECTS
 
-### 01 — Driver Behaviour Classification Using Sensor Fusion
+These are three of my deployed applications.
+
+| Project | Description | Application |
+|---|---|---|
+| Healthcare Data Analysis | Maternal healthcare analytics platform | [Open Demo](https://healthcare-data-analysis-komal.streamlit.app/) |
+| Agriculture Management System | Farmer, product and transaction management | [Open Demo](https://agriculturems.infy.click) |
+| Driver Behaviour Classification | Sensor-based driving behaviour prediction | [Project Demo Video](https://drive.google.com/file/d/1KMTKcSE927Nzse9Y-8uTltPXKUZUQth6/view?usp=drivesdk) |
+
+---
+
+## FEATURED PROJECTS
+
+<details open>
+<summary><b>01. Driver Behaviour Classification Using Sensor Fusion</b></summary>
+
 *Deep Learning · LSTM · Sensor Data Analysis*
 
-Developed as a collaborative final-year project focused on classifying driving behaviour using sensor data and deep learning.
+A collaborative final-year project focused on classifying driving behaviour using sensor data and deep learning.
 
-- Worked on sensor data preprocessing and feature engineering.
-- Explored multiple machine learning and deep learning architectures.
-- Developed and evaluated an LSTM-based classification model.
-- Created an interactive Gradio dashboard for predictions.
+- Sensor data preprocessing and feature engineering.
+- Exploration of multiple ML and deep learning architectures.
+- LSTM-based classification model development and evaluation.
+- Interactive Gradio dashboard for predictions.
 
 **Technologies:** Python, Pandas, NumPy, PyTorch, LSTM, Gradio
 
-[Explore Source Code](https://github.com/komalakhand/Driver-Behaviour-Classification-using-Sensor-Fusion-Final-Year-project) · [Watch Project Demo](https://drive.google.com/file/d/1KMTKcSE927Nzse9Y-8uTltPXKUZUQth6/view?usp=drivesdk)
+[Source Code](https://github.com/komalakhand/Driver-Behaviour-Classification-using-Sensor-Fusion-Final-Year-project) · [Demo Video](https://drive.google.com/file/d/1KMTKcSE927Nzse9Y-8uTltPXKUZUQth6/view?usp=drivesdk)
 
-### 02 — Healthcare Data Analysis
+</details>
+
+<details>
+<summary><b>02. Healthcare Data Analysis</b></summary>
+
 *Data Analytics · Machine Learning · Streamlit*
 
 An interactive maternal healthcare analytics platform designed to analyse risk factors, discover patterns, and generate meaningful insights.
 
-- Performed exploratory data analysis.
-- Analysed maternal healthcare risk factors.
-- Created visualizations to communicate insights.
-- Developed an interactive Streamlit application.
+- Exploratory data analysis.
+- Maternal healthcare risk factor analysis.
+- Data visualization and insight generation.
+- Interactive Streamlit application.
 
 **Technologies:** Python, Pandas, NumPy, Scikit-learn, Streamlit
 
-[Explore Source Code](https://github.com/komalakhand/Healthcare-Data-Analysis) · [View Live Application](https://healthcare-data-analysis-komal.streamlit.app/)
+[Source Code](https://github.com/komalakhand/Healthcare-Data-Analysis) · [Live Application](https://healthcare-data-analysis-komal.streamlit.app/)
 
-### 03 — Agriculture Management System
+</details>
+
+<details>
+<summary><b>03. Agriculture Management System</b></summary>
+
 *PHP · MySQL · Web Application Development*
 
-A web-based management system designed to organize agricultural activities and maintain farmer, product, loan, and transaction records.
+A web-based management system for organizing agricultural activities and maintaining farmer, product, loan, and transaction records.
 
-- Developed database-driven application modules.
-- Integrated PHP with MySQL.
-- Implemented farmer and product management.
-- Worked on deployment and database configuration.
+- Database-driven application modules.
+- PHP and MySQL integration.
+- Farmer and product management.
+- Application deployment and database configuration.
 
 **Technologies:** PHP, MySQL, HTML, CSS, JavaScript
 
-[Explore Source Code](https://github.com/komalakhand/agriculture-management-system) · [View Live Application](https://agriculturems.infy.click)
+[Source Code](https://github.com/komalakhand/agriculture-management-system) · [Live Application](https://agriculturems.infy.click)
 
-### 04 — Employee Attendance System
-*Java · Desktop Application*
+</details>
+
+<details>
+<summary><b>04. Employee Attendance System</b></summary>
+
+*Java · Desktop Application Development*
 
 A Java-based application for maintaining employee attendance records through a graphical user interface.
 
-- Developed application functionality using Java.
-- Implemented attendance record management.
-- Worked with Java Swing.
+- Employee attendance record management.
+- Java application development.
+- Java Swing interface.
 
 **Technologies:** Java, Java Swing
 
-[Explore Source Code](https://github.com/komalakhand/Employee-Attendance-System)
+[Source Code](https://github.com/komalakhand/Employee-Attendance-System)
 
-### 05 — Telemetry System
+</details>
+
+<details>
+<summary><b>05. Telemetry System</b></summary>
+
 *Formula SAE · Data Processing · Machine Learning*
 
 A collaborative Formula SAE project involving telemetry data processing and analysis.
 
-- Contributed to data preprocessing and machine learning tasks.
-- Worked with telemetry data for analysis.
-- Collaborated on a team-based engineering project.
+- Data preprocessing and machine learning contributions.
+- Telemetry data analysis.
+- Team-based engineering collaboration.
 
 **Technologies:** Python, Data Processing, Machine Learning
 
-[Explore Source Code](https://github.com/komalakhand/telemetry_system_vo)
+[Source Code](https://github.com/komalakhand/telemetry_system_vo)
+
+</details>
 
 ---
 
 ## INTERNSHIPS & CERTIFICATIONS
+
+<details>
+<summary><b>View Certifications & Professional Learning</b></summary>
 
 - Siemens Data Science Master Virtual Internship — AICTE EduSkills
 - NPTEL Machine Learning for Data Science — IIT Madras
@@ -115,6 +197,8 @@ A collaborative Formula SAE project involving telemetry data processing and anal
 - Altair Data Engineering Master Certification
 - Accenture Data Analytics & AI Virtual Experience — Forage
 - iBase Electrosoft — AI/ML Trainee
+
+</details>
 
 ---
 
@@ -128,11 +212,16 @@ A collaborative Formula SAE project involving telemetry data processing and anal
 
 ---
 
-## GITHUB
+## GITHUB ACTIVITY
 
-I use GitHub to document my learning, collaborate on projects, and showcase my technical work.
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=komalakhand&show_icons=true&theme=transparent&hide_border=true" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=komalakhand&layout=compact&theme=transparent&hide_border=true" width="49%" />
+</p>
 
-**Repositories:** [Explore My Projects](https://github.com/komalakhand?tab=repositories)
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=komalakhand&theme=github-compact&hide_border=true" width="100%" />
+</p>
 
 ---
 
@@ -142,8 +231,10 @@ I am interested in opportunities related to Data Analytics, Machine Learning, an
 
 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/komal-akhand-78305329a/)
 
-**GitHub:** [komalakhand](https://github.com/komalakhand)
+**GitHub:** [Explore my repositories](https://github.com/komalakhand?tab=repositories)
 
 ---
 
-*Learning continuously. Building practically. Growing with technology.*
+<p align="center">
+  <i>Learning continuously. Building practically. Growing with technology.</i>
+</p>
